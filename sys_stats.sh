@@ -25,16 +25,21 @@
 
 
 # Output the following information to a file called cpu
+   lscpu | head -n 5
+   lscpu | tail -n 12
     # 1. The first five lines of the command lscpu
     # 2. The last 12 lines of the command lscpu
     
 
 # Output the following information to a file called block_dev
+lsblk -o NAME,SIZE,TYPE > block_dev
     # 1. Only the name, size, and type of the block devices
     # 2. The output should use ascii characters for any tree formatting
     
     
 # Output the following information to a file called sata
+lsscsi -s 
+sudo hdparm sata
     # 1. Any Sata devices connected to the machine along with human readable sizes of the devices
     # 2. More specific information about each device that is connected to the machine
     
